@@ -8,7 +8,7 @@ const strip = u => String(u || '').replace(/\/+$/, '');
 let site = process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL : '');
 if (!site) { console.warn('SITE_URL not set: using http://localhost:3000 (fine for local test only)'); site = 'http://localhost:3000'; }
 site = strip(site); if (!/^https?:\/\//.test(site)) site = 'https://' + site;
-const app = strip(process.env.APP_URL || 'https://hamzamahmoudaboalhamd.github.io/radd') + '/';
+const app = strip(process.env.APP_URL || 'https://radd-app-ai.vercel.app') + '/';
 const gsc = String(process.env.GOOGLE_SITE_VERIFICATION || '').replace(/[^A-Za-z0-9_-]/g, '');
 const lastmod = new Date().toISOString().slice(0, 10);
 const SKIP = new Set(['dist', 'node_modules', '.git', 'build.js', 'vercel.json', 'package.json', 'README.md']);
