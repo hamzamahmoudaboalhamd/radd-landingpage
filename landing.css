@@ -210,3 +210,8 @@ summary::after{width:28px;height:28px;display:grid;place-items:center;border-rad
 header{box-shadow:0 1px 0 rgba(10,46,42,.04)}
 .hero{overflow-x:clip}@media(max-width:859px){.hero .wrap::before{display:none}}
 .plan.best .btn:not(.light):not(.line):not(.ghost-dark){background:#fff;color:var(--night)}
+
+.plan .p .was{font:600 20px/1 var(--font);color:var(--muted);text-decoration:line-through;margin-inline-end:4px}
+.plan .offer-tag{display:inline-block;margin:0 0 12px;padding:5px 12px;border-radius:999px;background:rgba(0,0,0,.06);font:700 13px/1.5 var(--font)}
+.plan.best .p .was{color:rgba(255,255,255,.7)}
+.plan.best .offer-tag{background:rgba(255,255,255,.16);color:#fff}

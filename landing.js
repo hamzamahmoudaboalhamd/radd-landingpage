@@ -1,4 +1,13 @@
 (function(){
+  try{
+    var d=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});
+    if(d>'2027-01-31'){
+      [].forEach.call(document.querySelectorAll('.plan .p[data-reg]'),function(p){var n=p.querySelector('.now'),w=p.querySelector('.was');if(n)n.textContent=p.getAttribute('data-reg');if(w)w.remove();});
+      [].forEach.call(document.querySelectorAll('[data-offer-tag]'),function(t){t.remove();});
+    }
+  }catch(e){}
+})();
+(function(){
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
   if(reduce)return;
   var chat=document.getElementById('chat'),notice=document.getElementById('notice');
